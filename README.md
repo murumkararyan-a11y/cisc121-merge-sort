@@ -68,9 +68,9 @@ Then open http://127.0.0.1:7860. Run the tests with `python test_sort.py`.
 
 ## Render Link
 
-> Paste your deployed Render URL here: `https://YOUR-APP.onrender.com`
+Deployed Render URL : https://cisc121-merge-sort-eiq3.onrender.com
 
-GitHub repository: `PASTE LINK HERE`
+GitHub repository: https://github.com/murumkararyan-a11y/cisc121-merge-sort
 
 ## Testing
 
